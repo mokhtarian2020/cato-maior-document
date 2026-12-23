@@ -1,0 +1,12 @@
+# Same versions as LexiCare (lexicare_new-backend image) for the copied extraction: parity.
+pymupdf==2.2
+pytesseract==0.3.13
+pdf2image==1.17.1
+pillow==13.0.0
+numpy==2.4.6
+ollama==0.6.5
+httpx==0.29.0
+pydantic==2.14.4
+# New in this service
+python-docx==1.2.0
+defusedxml==0.7.1

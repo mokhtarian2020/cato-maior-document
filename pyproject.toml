@@ -1,0 +1,10 @@
+[project]
+name = "cmdoc"
+version = "0.1.0"
+description = "Cato Maior Document: medical documents of one patient -> draft Patient Summary with cited sources"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-p no:cacheprovider"
